@@ -1,5 +1,5 @@
 {
-  "name": "@prisma/client-engine-runtime",
+  "name": "@prisma/client-engine",
   "version": "0.0.0",
   "description": "This package is intended for Prisma's internal use",
   "main": "dist/index.js",
@@ -20,7 +20,7 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/prisma/prisma.git",
-    "directory": "packages/client-engine-runtime"
+    "directory": "packages/client-engine"
   },
   "license": "Apache-2.0",
   "dependencies": {
